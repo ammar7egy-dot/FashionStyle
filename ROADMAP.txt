@@ -1,0 +1,44 @@
+# 👕 FashionStyle — v0.1.0 Roadmap
+
+## 🏗️ Foundation
+
+- [ ] إنشاء هيكل المشروع
+- [ ] إعداد Python Environment
+- [ ] تثبيت PySide6
+- [ ] إنشاء main.py
+- [ ] إنشاء MainWindow
+- [ ] إنشاء نظام Navigation
+- [ ] إنشاء HomePage
+- [ ] إنشاء Theme System
+- [ ] إضافة Light Mode
+- [ ] إضافة Dark Mode
+- [ ] إنشاء نظام ألوان موحد
+- [ ] إنشاء نظام خطوط
+- [ ] إنشاء Widgets أساسية قابلة لإعادة الاستخدام
+- [ ] إنشاء طبقة Data
+- [ ] إعداد Local Storage
+- [ ] تجهيز مجلد Assets
+- [ ] إضافة الشعار والأيقونات الأساسية
+- [ ] كتابة requirements.txt
+- [ ] كتابة .gitignore
+- [ ] تحديث README.md
+- [ ] اختبار تشغيل التطبيق
+- [ ] إنشاء أول Commit
+- [ ] رفع المشروع إلى GitHub
+
+## 🎯 النتيجة المطلوبة
+
+FashionStyle v0.1.0 يجب أن يحتوي على:
+
+✅ تطبيق يعمل  
+✅ واجهة رئيسية  
+✅ Navigation  
+✅ Light / Dark Mode  
+✅ Theme System  
+✅ هيكل بيانات جاهز  
+✅ تخزين محلي جاهز  
+✅ مشروع منظم وقابل للتوسع  
+
+## 🚀 بعد الانتهاء
+
+➡️ الانتقال إلى **v0.2.0 — My Closet 👕**
